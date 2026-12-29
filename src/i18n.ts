@@ -87,7 +87,7 @@ export const ui = {
       mirroir:
         'An AI agent that drives a real iPhone. It turns a recipe video into a grocery list, plays games and gets things done in any app on the phone.',
       relay:
-        'A service we run. It links Claude or another AI assistant to your iPhone, through your Mac. The connection is encrypted: nobody in between, us included, can read the screen or the taps.',
+        'A service we run. It links an AI assistant to your iPhone, through your Mac. The connection is encrypted: nobody in between, us included, can read the screen or the taps.',
       trailsnag:
         'Trail-issue reporting for trail networks. Hikers report a problem in 30 seconds with no account, and the trail stewards handle it on a map.',
       learnMore: 'Overview',
@@ -214,7 +214,7 @@ export const ui = {
       mirroir:
         "Un agent IA qui pilote un vrai iPhone. Il transforme une vidéo de recette en liste d'épicerie, joue à des jeux et accomplit des tâches dans n'importe quelle app du téléphone.",
       relay:
-        "Un service que nous exploitons. Il relie Claude ou un autre assistant IA à votre iPhone, en passant par votre Mac. La connexion est chiffrée : personne entre les deux, pas même nous, ne peut lire l'écran ni les gestes.",
+        "Un service que nous exploitons. Il relie un assistant IA à votre iPhone, en passant par votre Mac. La connexion est chiffrée : personne entre les deux, pas même nous, ne peut lire l'écran ni les gestes.",
       trailsnag:
         'Signalement des problèmes sur les réseaux de sentiers. Les randonneurs signalent un problème en 30 secondes, sans compte, et les gestionnaires des sentiers le traitent sur une carte.',
       learnMore: 'En savoir plus',
