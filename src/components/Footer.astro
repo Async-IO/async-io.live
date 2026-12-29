@@ -1,8 +1,10 @@
 ---
-import { langOf, ui } from '../i18n';
+import { langOf, switchTarget, ui } from '../i18n';
 
 const currentYear = new Date().getFullYear();
-const t = ui[langOf(Astro.url.pathname)];
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
+const otherLang = lang === 'fr' ? 'en' : 'fr';
 // The company pages are commercial; the docs and GitHub links only show on the Atmosphere pages.
 const onAtmosphere = Astro.url.pathname.startsWith('/atmosphere/');
 
@@ -48,6 +50,9 @@ const links = [
       <p class="footer-copyright">
         &copy; 2013&ndash;{currentYear} Async IO. {t.footer.rights}
       </p>
+      <a href={switchTarget(Astro.url.pathname)} class="footer-link" hreflang={otherLang} lang={otherLang}>
+        {t.footer.switchLabel}
+      </a>
     </div>
   </div>
 </footer>

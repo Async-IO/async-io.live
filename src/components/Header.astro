@@ -1,9 +1,8 @@
 ---
-import { langOf, switchTarget, ui } from '../i18n';
+import { langOf, ui } from '../i18n';
 
 const lang = langOf(Astro.url.pathname);
 const t = ui[lang];
-const otherLang = lang === 'fr' ? 'en' : 'fr';
 // The company pages are commercial; the docs link only shows on the Atmosphere product page.
 const onAtmosphere = Astro.url.pathname.startsWith('/atmosphere/');
 
@@ -39,17 +38,6 @@ const navLinks = [
             </a>
           </li>
         ))}
-        <li>
-          <a
-            href={switchTarget(Astro.url.pathname)}
-            class="nav-link lang-switch"
-            hreflang={otherLang}
-            lang={otherLang}
-            aria-label={t.nav.switchAria}
-          >
-            {t.nav.switchLabel}
-          </a>
-        </li>
       </ul>
     </nav>
 
@@ -180,14 +168,6 @@ const navLinks = [
     background: var(--color-accent);
   }
 
-  .lang-switch {
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-    padding: 2px 6px;
-    border: 1px solid var(--color-border-accent);
-    border-radius: 4px;
-  }
 
 
   .mobile-menu-btn {
@@ -265,11 +245,6 @@ const navLinks = [
       padding: var(--space-sm) var(--space-xl);
     }
 
-    .lang-switch {
-      font-family: var(--font-mono);
-      font-size: 0.875rem;
-      padding: var(--space-xs) var(--space-sm);
-    }
 
     .mobile-menu-btn {
       display: flex;
