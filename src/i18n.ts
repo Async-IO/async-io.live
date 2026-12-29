@@ -8,6 +8,7 @@ const pairs: Record<string, string> = {
   '/': '/fr/',
   '/contact/': '/fr/contact/',
   '/privacy/': '/fr/confidentialite/',
+  '/terms/': '/fr/conditions/',
 };
 
 const normalize = (path: string) => (path.endsWith('/') ? path : path + '/');
@@ -37,6 +38,7 @@ export const ui = {
     home: '/',
     contact: '/contact/',
     privacy: '/privacy/',
+    terms: '/terms/',
     nav: {
       services: 'Services',
       support: 'Support',
@@ -55,6 +57,7 @@ export const ui = {
       blog: 'Blog',
       contact: 'Contact',
       privacy: 'Privacy',
+      terms: 'Terms',
       rights: 'All rights reserved.',
     },
     meta: {
@@ -160,6 +163,7 @@ export const ui = {
     home: '/fr/',
     contact: '/fr/contact/',
     privacy: '/fr/confidentialite/',
+    terms: '/fr/conditions/',
     nav: {
       services: 'Services',
       support: 'Support',
@@ -178,6 +182,7 @@ export const ui = {
       blog: 'Blogue',
       contact: 'Contact',
       privacy: 'Confidentialité',
+      terms: 'Conditions',
       rights: 'Tous droits réservés.',
     },
     meta: {

@@ -1,4 +1,4 @@
-/* Shared by the English and French privacy pages. */
+/* Shared by the English and French privacy and terms pages. */
   .legal {
     padding: calc(var(--space-4xl) + 60px) var(--space-xl) var(--space-4xl);
     min-height: 100vh;
