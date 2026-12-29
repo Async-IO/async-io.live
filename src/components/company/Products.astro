@@ -90,53 +90,61 @@ const products = [
     links: [{ href: 'https://trailsnag.com', label: 'trailsnag.com', external: true }],
   },
 ];
+
+// What we maintain is open source; what we run is a hosted service. Each group has its own section.
+const groups = [
+  { id: 'products', title: t.products.title, alt: true, items: products.slice(0, 2) },
+  { id: 'run', title: t.products.runTitle, alt: false, items: products.slice(2) },
+];
 ---
 
-<section class="co-section alt" id="products">
-  <div class="co-container">
-    <h2 class="co-title">{t.products.title}</h2>
-    <div class="products-grid">
-      {products.map((p) => (
-        <article class="co-card product">
-          <a href={p.href} class="product-media" tabindex="-1">
-            {p.media.kind === 'image' ? (
-              <img src={p.media.src} alt={p.media.alt} loading="lazy" decoding="async" width="1280" height="800" />
-            ) : (
-              <video
-                src={p.media.src}
-                poster={p.media.poster}
-                aria-label={p.media.alt}
-                muted
-                loop
-                playsinline
-                preload="none"
-                width="1280"
-                height="800"
-              ></video>
-            )}
-          </a>
-          <h3 class="product-name">
-            <span class="product-icon" set:html={p.icon} />
-            <a href={p.href}>{p.name}</a>
-          </h3>
-          {p.meta && <span class="product-meta">{p.meta}</span>}
-          <p class="product-tagline">{p.tagline}</p>
-          <div class="product-links">
-            {p.links.map((l) => (
-              <a
-                href={l.href}
-                class="co-link"
-                {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-              >
-                {l.label}
-              </a>
-            ))}
-          </div>
-        </article>
-      ))}
+{groups.map((g) => (
+  <section class={g.alt ? 'co-section alt' : 'co-section'} id={g.id}>
+    <div class="co-container">
+      <h2 class="co-title">{g.title}</h2>
+      <div class="products-grid">
+        {g.items.map((p) => (
+          <article class="co-card product">
+            <a href={p.href} class="product-media" tabindex="-1">
+              {p.media.kind === 'image' ? (
+                <img src={p.media.src} alt={p.media.alt} loading="lazy" decoding="async" width="1280" height="800" />
+              ) : (
+                <video
+                  src={p.media.src}
+                  poster={p.media.poster}
+                  aria-label={p.media.alt}
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  width="1280"
+                  height="800"
+                ></video>
+              )}
+            </a>
+            <h3 class="product-name">
+              <span class="product-icon" set:html={p.icon} />
+              <a href={p.href}>{p.name}</a>
+            </h3>
+            {p.meta && <span class="product-meta">{p.meta}</span>}
+            <p class="product-tagline">{p.tagline}</p>
+            <div class="product-links">
+              {p.links.map((l) => (
+                <a
+                  href={l.href}
+                  class="co-link"
+                  {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
+                  {l.label}
+                </a>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+))}
 
 <script>
   // Play each demo only while it is on screen; leave the poster for reduced-motion visitors.

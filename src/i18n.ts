@@ -76,6 +76,7 @@ export const ui = {
     },
     products: {
       title: 'What we maintain',
+      runTitle: 'What we run',
       atmosphereMeta: 'Enterprise support',
       atmosphereAlt: 'The Atmosphere Console: a coordinator sends a prompt to four agents and writes the briefing',
       mirroirAlt: 'Claude using mirroir to build a grocery list on an iPhone from a recipe video',
@@ -87,7 +88,7 @@ export const ui = {
       mirroir:
         'An AI agent that drives a real iPhone. It turns a recipe video into a grocery list, plays games and gets things done in any app on the phone.',
       relay:
-        'A service we run. It links an AI assistant to your iPhone, through your Mac. The connection is encrypted: nobody in between, us included, can read the screen or the taps.',
+        'It links an AI assistant to your iPhone, through your Mac. The connection is encrypted: nobody in between, us included, can read the screen or the taps.',
       trailsnag:
         'Trail-issue reporting for trail networks. Hikers report a problem in 30 seconds with no account, and the trail stewards handle it on a map.',
       learnMore: 'Overview',
@@ -203,6 +204,7 @@ export const ui = {
     },
     products: {
       title: 'Ce que nous maintenons',
+      runTitle: 'Ce que nous exploitons',
       atmosphereMeta: 'Support entreprise',
       atmosphereAlt: "La console Atmosphere : un coordonnateur confie une demande à quatre agents et rédige la synthèse",
       mirroirAlt: "Claude utilise mirroir pour créer une liste d'épicerie sur un iPhone à partir d'une vidéo de recette",
@@ -214,7 +216,7 @@ export const ui = {
       mirroir:
         "Un agent IA qui pilote un vrai iPhone. Il transforme une vidéo de recette en liste d'épicerie, joue à des jeux et accomplit des tâches dans n'importe quelle app du téléphone.",
       relay:
-        "Un service que nous exploitons. Il relie un assistant IA à votre iPhone, en passant par votre Mac. La connexion est chiffrée : personne entre les deux, pas même nous, ne peut lire l'écran ni les gestes.",
+        "Il relie un assistant IA à votre iPhone, en passant par votre Mac. La connexion est chiffrée : personne entre les deux, pas même nous, ne peut lire l'écran ni les gestes.",
       trailsnag:
         'Signalement des problèmes sur les réseaux de sentiers. Les randonneurs signalent un problème en 30 secondes, sans compte, et les gestionnaires des sentiers le traitent sur une carte.',
       learnMore: 'En savoir plus',
